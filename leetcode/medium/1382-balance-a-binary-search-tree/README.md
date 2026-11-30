@@ -37,9 +37,9 @@ Output: [2,1,3]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 21 ms (beats 22.22%)  
-**Memory:** 65.7 MB (beats 46.94%)  
-**Submitted:** 2026-11-30T19:27:18.558Z  
+**Runtime:** 0 ms  
+**Memory:** 8.3 MB  
+**Submitted:** 2026-11-30T19:27:23.734Z  
 
 ```cpp
 /**
