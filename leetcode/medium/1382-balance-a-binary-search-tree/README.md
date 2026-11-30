@@ -38,8 +38,8 @@ Output: [2,1,3]
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.7 MB  
-**Submitted:** 2026-11-30T19:26:52.246Z  
+**Memory:** 8.3 MB  
+**Submitted:** 2026-11-30T19:27:00.432Z  
 
 ```cpp
 /**
@@ -62,7 +62,7 @@ public:
         }
         inorder(root->right, arr);
         arr.push_back(root->val);
-        inorder(root->right, arr);
+        inorder(root->left, arr);
     }
     TreeNode* build(vector<int>& arr, int start, int end) {
 
