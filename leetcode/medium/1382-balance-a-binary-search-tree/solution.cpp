@@ -16,9 +16,9 @@ public:
         if (root == NULL) {
             return;
         }
-        inorder(root->right, arr);
-        arr.push_back(root->val);
         inorder(root->left, arr);
+        arr.push_back(root->val);
+        inorder(root->right, arr);
     }
     TreeNode* build(vector<int>& arr, int start, int end) {
 
