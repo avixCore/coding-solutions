@@ -18,7 +18,7 @@ public:
         }
         inorder(root->right, arr);
         arr.push_back(root->val);
-        inorder(root->right, arr);
+        inorder(root->left, arr);
     }
     TreeNode* build(vector<int>& arr, int start, int end) {
 
