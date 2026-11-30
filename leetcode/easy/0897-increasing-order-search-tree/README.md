@@ -35,8 +35,8 @@ Output: [1,null,5,null,7]
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.8 MB (beats 76.09%)  
-**Submitted:** 2026-11-30T19:07:42.978Z  
+**Memory:** 10.7 MB (beats 90.73%)  
+**Submitted:** 2026-11-30T20:31:00.551Z  
 
 ```cpp
 /**
