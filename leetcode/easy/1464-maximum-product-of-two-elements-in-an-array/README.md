@@ -50,9 +50,9 @@ Output: 12
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8 MB  
-**Submitted:** 2026-12-05T03:49:29.057Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 13.3 MB (beats 95.44%)  
+**Submitted:** 2026-12-05T03:50:05.146Z  
 
 ```cpp
 class Solution {
@@ -68,7 +68,7 @@ public:
                     max2 = num;
                 }
             }
-            return (max2 - 1) * (max2 - 1);
+            return (max1 - 1) * (max2 - 1);
     }
 };
 ```
