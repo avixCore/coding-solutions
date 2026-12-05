@@ -65,7 +65,7 @@ C++
 **Language:** C++  
 **Runtime:** 0 ms  
 **Memory:** 7.7 MB  
-**Submitted:** 2026-12-05T10:48:41.462Z  
+**Submitted:** 2026-12-05T10:48:59.895Z  
 
 ```cpp
 class Solution {
@@ -75,7 +75,7 @@ public:
         for (char c : s) {
         if (!st.empty()) {
         int diff = abs(st.back() - c);
-        if (diff == 1 || diff == 26) {
+        if (diff == 0 || diff == 26) {
             st.pop_back();
             continue;
             }
