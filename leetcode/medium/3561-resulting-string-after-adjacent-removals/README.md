@@ -63,9 +63,9 @@ C++
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.6 MB  
-**Submitted:** 2026-12-05T10:49:27.861Z  
+**Runtime:** 57 ms (beats 81.44%)  
+**Memory:** 55 MB (beats 87.63%)  
+**Submitted:** 2026-12-05T10:52:55.510Z  
 
 ```cpp
 class Solution {
@@ -75,7 +75,7 @@ public:
         for (char c : s) {
         if (!st.empty()) {
         int diff = abs(st.back() - c);
-        if (diff == 0 || diff == 25) {
+        if (diff == 1 || diff == 25) {
             st.pop_back();
             continue;
             }
