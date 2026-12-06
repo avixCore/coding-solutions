@@ -5,7 +5,7 @@ public:
         for (char c : s) {
         if (!st.empty()) {
         int diff = abs(st.back() - c);
-        if (diff == 1 || diff == 25) {
+        if (diff == 0 || diff == 25) {
             st.pop_back();
             continue;
             }
