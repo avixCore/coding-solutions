@@ -47,7 +47,7 @@ Explanation: It is impossible to make all the strings equal using the operation.
 **Language:** C++  
 **Runtime:** 0 ms  
 **Memory:** 8.3 MB  
-**Submitted:** 2026-12-09T00:24:12.724Z  
+**Submitted:** 2026-12-09T00:25:24.869Z  
 
 ```cpp
 class Solution {
