@@ -47,8 +47,8 @@ Output: 3
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2026-12-14T09:10:20.979Z  
+**Memory:** 41.8 MB  
+**Submitted:** 2026-12-14T09:10:29.936Z  
 
 ```java
 class Solution {
@@ -65,7 +65,7 @@ class Solution {
         int[] vis = new int[n];
         int count = 0;
         for(int i = 0; i < n; i++) {
-            if(vis[i] == 0) {
+            if(vis[i] == 1) {
                 count++;
                 dfs(i, isConnected, vis);
             }
