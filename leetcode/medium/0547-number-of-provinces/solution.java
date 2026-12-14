@@ -12,7 +12,7 @@ class Solution {
         int[] vis = new int[n];
         int count = 0;
         for(int i = 0; i < n; i++) {
-            if(vis[i] == 1) {
+            if(vis[i] == 0) {
                 count++;
                 dfs(i, isConnected, vis);
             }
