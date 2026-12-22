@@ -60,9 +60,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms  
-**Memory:** 42.4 MB  
-**Submitted:** 2026-12-22T15:38:37.942Z  
+**Runtime:** 4 ms (beats 83.81%)  
+**Memory:** 43.5 MB (beats 49.13%)  
+**Submitted:** 2026-12-22T15:38:42.314Z  
 
 ```java
 class Solution {
@@ -73,7 +73,7 @@ class Solution {
         }
         Arrays.sort(freq);
         int deletions = 0;
-        for (int i = 0; i < 26 ; i++) {
+        for (int i = 0; i < 26 - k ; i++) {
             deletions += freq[i];
         }
         return deletions; 
