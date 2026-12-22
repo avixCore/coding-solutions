@@ -6,7 +6,7 @@ class Solution {
         }
         Arrays.sort(freq);
         int deletions = 0;
-        for (int i = 0; i < 26 ; i++) {
+        for (int i = 0; i < 26 - k ; i++) {
             deletions += freq[i];
         }
         return deletions; 
